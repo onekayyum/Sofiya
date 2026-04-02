@@ -1,4 +1,4 @@
-# Udhaar System (Credit Shop Management App)
+# Udhaar System (Credit Shop Management App) Veraion 2
 
 Production-ready MVP for web + Android APK + iOS using **Expo React Native** (frontend), **Node.js + Express** (backend), and **SQLite** (local + server sync target).
 
