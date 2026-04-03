@@ -1,0 +1,15 @@
+{
+  "name": "udhaar-system",
+  "private": true,
+  "workspaces": [
+    "apps/server",
+    "apps/mobile"
+  ],
+  "scripts": {
+    "dev:server": "npm --prefix apps/server run dev",
+    "dev:mobile": "npm --prefix apps/mobile run start",
+    "build:server": "npm --prefix apps/server run build",
+    "build:mobile:web": "npm --prefix apps/mobile run build:web"
+  },
+  "main": "apps/mobile/index.js"
+}
